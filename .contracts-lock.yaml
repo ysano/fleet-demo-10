@@ -1,0 +1,5 @@
+# 実装対象契約の宣言。毎 PR で contract-pin が contracts-versions.json と突合する。
+contracts:
+  - name: orders-api
+    version: "1.0.0"
+    source: fleet-demo-09
